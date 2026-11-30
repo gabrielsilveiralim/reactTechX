@@ -20,7 +20,7 @@ git clone URL_DO_REPOSITORIO
 Acesse a pasta:
 
 ```bash
-cd devcomponents
+cd semana03
 ```
 
 Instale as dependências:
