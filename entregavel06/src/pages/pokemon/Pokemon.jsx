@@ -4,7 +4,7 @@ import Badge from "../../components/ui/Badge"
 import Button from "../../components/ui/Button"
 import SearchForm from "../../components/pokemon/SearchForm"
 import PokemonCard from "../../components/pokemon/PokemonCard"
-import { getPokemon } from "../../services/pokemonService"
+import { getPokemon } from "../../service/pokemonService"
 
 /**
  * @author Gabriel
