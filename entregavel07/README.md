@@ -1,6 +1,11 @@
-# Entregável 07  - Portfólio
+# Entregável 08 - projeto final
+## Acesso ao projeto
+
+- **Aplicação publicada:** [Acessar portfólio](https://react-tech-x.vercel.app/)
+- **Repositório GitHub:** [Código-fonte](https://github.com/gabrielsilveiralim/reactTechX/tree/main/entregavel07)
 
 ## Tecnologias utilizadas
+
 - React
 - JavaScript
 - JSX
@@ -10,55 +15,79 @@
 - Context API
 - Fetch API
 - GitHub REST API
+- Vercel
 
 ## Funcionalidades
 
 - Página inicial com apresentação profissional.
-- Página de projetos com dados obtidos da API do GitHub.
+- Página de projetos integrada à API do GitHub.
 - Página Sobre com informações e tecnologias.
-- Navegação entre páginas utilizando React Router.
-- Destaque da rota ativa com `NavLink`.
+- Navegação dinâmica utilizando React Router.
+- Navbar responsiva com destaque da rota ativa.
 - Layout compartilhado com Header, Footer e Outlet.
 - Componentes reutilizáveis com Tailwind CSS.
 - Alternância entre tema claro e escuro.
-- Gerenciamento global do tema com Context API.
-- Persistência da preferência no `localStorage`.
-- Tratamento de carregamento e erros nas requisições.
-- Layout responsivo.
-- Página de erro 404.
+- Persistência do tema no `localStorage`.
+- Tratamento de carregamento e erros da API.
+- Página personalizada para rotas inexistentes.
+- Interface responsiva para desktop e dispositivos móveis.
+- Aplicação publicada na Vercel.
+
+## Capturas de tela
+
+### Página inicial — Desktop
+
+![Portfólio em Desktop](./docs/desktop.png)
+
+### Página inicial — Mobile
+
+![Portfólio em Mobile](./docs/mobile.png)
+
+### Projetos — Integração com GitHub
+
+![Página de Projetos](./docs/projetos.png)
+
+### Tema escuro
+![Portfólio com Tema Escuro](./docs/tema-escuro.png)
 
 ## Páginas
 
 ### Início
-Página principal do portfólio, responsável pela apresentação profissional e destaque das áreas de interesse.
+
+Página principal responsável pela apresentação profissional e pelo destaque das áreas de interesse.
+
 **Rota:** `/`
 
 ### Projetos
-Página responsável por consultar e apresentar os repositórios públicos do GitHub.
-As informações são obtidas através de uma requisição HTTP e exibidas em componentes Card reutilizáveis.
+
+Página que apresenta os repositórios públicos consultados através da GitHub REST API.
+
+Cada projeto é exibido em um Card contendo informações como nome, descrição, linguagem de programação e link para o repositório.
+
 **Rota:** `/projetos`
 
 ### Sobre
-Página com informações profissionais, tecnologias e objetivos de desenvolvimento.
+
+Página que apresenta informações profissionais, tecnologias utilizadas e objetivos de desenvolvimento.
+
 **Rota:** `/sobre`
 
 ## Arquitetura da aplicação
-A aplicação foi organizada em diferentes camadas para separar responsabilidades e facilitar sua manutenção.
 
-**components:** contém componentes reutilizáveis da interface e elementos compartilhados do layout.
+A estrutura do projeto foi organizada com separação de responsabilidades para facilitar a manutenção e evolução do código.
 
-**pages:** armazena os componentes responsáveis por representar as páginas da aplicação.
+- **components:** componentes reutilizáveis e elementos compartilhados da interface.
+- **pages:** páginas da aplicação e seus respectivos conteúdos.
+- **services:** comunicação com APIs externas e tratamento de respostas.
+- **contexts:** gerenciamento de estados globais com Context API.
+- **hooks:** hooks personalizados para reutilização de lógica.
+- **routes:** configuração das rotas e navegação da aplicação.
 
-**services:** centraliza a comunicação com APIs externas, separando as requisições HTTP da interface.
-
-**contexts:** contém o gerenciamento de estados globais através da Context API.
-
-**hooks:** reúne hooks personalizados para reutilização de lógica entre componentes.
-
-**routes:** centraliza a configuração das rotas utilizando React Router.
+Essa organização contribui para a reutilização de componentes, legibilidade do código e facilidade de manutenção.
 
 ## Integração com a API
-A aplicação utiliza a GitHub REST API para consultar os repositórios públicos de um usuário.
+
+A aplicação utiliza a GitHub REST API para consultar os repositórios públicos do desenvolvedor.
 
 **Endpoint utilizado:**
 
@@ -66,24 +95,23 @@ A aplicação utiliza a GitHub REST API para consultar os repositórios público
 https://api.github.com/users/gabrielsilveiralim/repos
 ```
 
-O serviço `githubService.js` realiza a requisição utilizando `fetch` e `async/await`.
+O arquivo `githubService.js` centraliza a comunicação com a API utilizando `fetch` e `async/await`.
 
-Os dados são processados e apresentados na página de projetos através do hook personalizado `useGithubRepos`.
-
-A aplicação também possui tratamento de erros e indicador de carregamento.
+O hook `useGithubRepos` gerencia os estados de carregamento, sucesso e erro, disponibilizando os resultados para a página de projetos.
 
 Documentação oficial: https://docs.github.com/en/rest
 
 ## Gerenciamento de temas
-O projeto utiliza Context API para compartilhar o tema visual entre os componentes.
+
+O projeto utiliza Context API para compartilhar o estado do tema entre os componentes da aplicação.
 
 O `ThemeContext` disponibiliza o tema atual e uma função responsável por alternar entre os modos claro e escuro.
 
-A preferência é armazenada no `localStorage`, permitindo que seja restaurada quando a página for recarregada.
+A preferência é armazenada no `localStorage`, permitindo que seja restaurada após o recarregamento da página.
 
-O Tailwind CSS utiliza a variante `dark:` para aplicar estilos diferentes conforme o tema selecionado.
+Os estilos são aplicados utilizando a variante `dark:` do Tailwind CSS.
 
-## Como executar o projeto
+## Como executar localmente
 
 **1. Clone o repositório:**
 
@@ -91,10 +119,10 @@ O Tailwind CSS utiliza a variante `dark:` para aplicar estilos diferentes confor
 git clone URL_DO_REPOSITORIO
 ```
 
-**2. Acesse a pasta:**
+**2. Acesse a pasta do projeto:**
 
 ```bash
-cd entregavel07
+cd NOME_DO_REPOSITORIO/entregavel07
 ```
 
 **3. Instale as dependências:**
@@ -111,53 +139,57 @@ npm run dev
 
 Acesse o endereço local informado pelo Vite no terminal.
 
-**5. Execute o build de produção:**
+## Build e validação
 
-```bash
-npm run build
-```
-
-**6. Execute a verificação do ESLint:**
+Execute a verificação do ESLint:
 
 ```bash
 npm run lint
 ```
 
-## Conceitos aplicados
+Gere o build de produção:
 
-### React Router
+```bash
+npm run build
+```
 
-Responsável pela navegação entre páginas sem recarregamento completo do documento HTML.
+Teste a versão compilada:
 
-### Context API
+```bash
+npm run preview
+```
 
-Permite compartilhar o estado do tema entre componentes sem precisar passar props manualmente por toda a árvore da aplicação.
+## Deploy
+A aplicação está publicada na Vercel.
 
-### localStorage
+**URL:** https://react-tech-x.vercel.app/
 
-Armazena a preferência de tema no navegador, permitindo restaurá-la em acessos posteriores.
+A configuração de deploy utiliza:
 
-### Hooks personalizados
+| Configuração | Valor |
+|---|---|
+| Framework | Vite |
+| Root Directory | `entregavel07` |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
 
-O hook `useGithubRepos` centraliza a lógica de consulta de repositórios, incluindo os estados de carregamento, sucesso e erro.
+O arquivo `vercel.json` é utilizado para configurar o SPA Fallback, permitindo que as rotas internas do React Router sejam acessadas diretamente sem retornar erro 404 do servidor.
 
-### Consumo de API
+## Reflexão — Documentação e publicação de projetos
 
-A aplicação realiza requisições assíncronas utilizando a Fetch API e apresenta informações reais retornadas pelo GitHub.
+**Qual o impacto de ter um projeto documentado e publicado no seu portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?**
 
-## Reflexão — Organização e separação de responsabilidades
+Ter um projeto documentado e publicado é importante porque demonstra não apenas o conhecimento em programação, mas também a capacidade de desenvolver, organizar e disponibilizar uma aplicação funcional.
 
-**Qual a importância de separar as páginas (`pages`) dos componentes reutilizáveis (`components`) e da lógica de API (`services`) em um projeto React que está crescendo?**
+A publicação permite que recrutadores e outros desenvolvedores acessem o projeto diretamente pelo navegador, conhecendo suas funcionalidades e observando a aplicação prática das tecnologias utilizadas.
 
-Separar as responsabilidades é importante para manter o código organizado, facilitar sua manutenção e permitir que a aplicação evolua sem acumular funcionalidades em um único arquivo ou componente.
+Já a documentação permite compreender o objetivo do projeto, sua estrutura, as ferramentas utilizadas e as instruções necessárias para executá-lo.
 
-A pasta `pages` contém os componentes que representam as diferentes páginas da aplicação. Cada página organiza os elementos necessários para apresentar determinado conteúdo ao usuário.
+O README costuma ser um dos primeiros arquivos consultados em um repositório porque apresenta uma visão geral do projeto, permitindo entender rapidamente sua finalidade sem precisar analisar todo o código-fonte.
 
-Já a pasta `components` armazena elementos reutilizáveis, como botões, Cards e componentes de layout. Essa separação evita a repetição de código e mantém a identidade visual consistente entre as páginas.
+Um README bem organizado, com descrição, funcionalidades, capturas de tela e links de acesso, demonstra preocupação com a apresentação e manutenção do software.
 
-A pasta `services`, por sua vez, concentra a comunicação com APIs externas. Dessa maneira, a lógica de requisição e tratamento das respostas fica separada dos componentes responsáveis pela apresentação das informações.
+Além disso, a documentação facilita a colaboração entre desenvolvedores e contribui para a construção de um portfólio profissional mais completo.
 
-Essa organização também facilita testes, correções e alterações futuras. Caso seja necessário modificar uma API, por exemplo, a alteração pode ficar concentrada no serviço correspondente, sem exigir mudanças em toda a interface.
-
-Em projetos maiores, essa separação contribui para a escalabilidade, reutilização de código e colaboração entre desenvolvedores, tornando a arquitetura mais clara e previsível.
+Portanto, publicar e documentar projetos é uma forma de demonstrar habilidades técnicas, organização e capacidade de concluir o ciclo de desenvolvimento de uma aplicação.
 
