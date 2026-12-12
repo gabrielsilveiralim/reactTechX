@@ -1,0 +1,180 @@
+﻿=== ARQUIVOS DO PROJETO ===
+.gitignore
+diagnostico-portfolio.txt
+eslint.config.js
+index.html
+package-lock.json
+package.json
+README.md
+vercel.json
+vite.config.js
+docs\desktop.png
+docs\mobile.png
+docs\projetos.png
+public\assets\resumo.pdf
+public\images\mensageria.png
+public\images\neuron.png
+public\images\ogmo.png
+src\main.jsx
+src\app\App.jsx
+src\app\routes.jsx
+src\components\layout\container\Container.jsx
+src\components\layout\footer\Footer.jsx
+src\components\layout\header\Header.jsx
+src\components\ui\LoadingLineReveal.jsx
+src\components\ui\SectionTitle.jsx
+src\data\profile.js
+src\features\about\AboutSection.jsx
+src\features\contact\Contact.jsx
+src\features\contact\contactLinks.js
+src\features\contact\ContactSection.jsx
+src\features\contact\terminalCommands.js
+src\features\contact\useTerminal.js
+src\features\experience\experience.js
+src\features\experience\ExperienceItem.jsx
+src\features\experience\ExperienceSection.jsx
+src\features\hero\HeroSection.jsx
+src\features\hero\NameDraw.jsx
+src\features\projects\ProjectCard.jsx
+src\features\projects\projects.js
+src\features\projects\ProjectsSection.jsx
+src\features\skills\skills.js
+src\features\skills\SkillsSection.jsx
+src\hooks\useCommitsToday.js
+src\hooks\useReducedMotion.js
+src\layouts\MainLayout\MainLayout.jsx
+src\pages\Home\Home.jsx
+src\styles\globals.css
+
+=== PACKAGE.JSON ===
+{
+  "name": "portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/clarity-city": "^5.3.1",
+    "@fontsource/geist": "^5.3.1",
+    "@fontsource/geist-mono": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@fontsource/unbounded": "^5.3.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "gsap": "^3.15.0",
+    "lucide-react": "^1.8.0",
+    "motion": "^14.7.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.7.0",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.30.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "vite": "^7.0.4"
+  }
+}
+
+=== DEPENDENCIAS INSTALADAS ===
+portfolio@0.0.0 C:\Users\gabri\OneDrive\Documentos\VsCode\TechX\Web\entregaveis\entregavel07
+Ôö£ÔöÇÔöÇ @eslint/js@9.39.4
+Ôö£ÔöÇÔöÇ @fontsource/clarity-city@5.3.1
+Ôö£ÔöÇÔöÇ @fontsource/geist-mono@5.3.0
+Ôö£ÔöÇÔöÇ @fontsource/geist@5.3.1
+Ôö£ÔöÇÔöÇ @fontsource/ibm-plex-mono@5.3.0
+Ôö£ÔöÇÔöÇ @fontsource/jetbrains-mono@5.3.0
+Ôö£ÔöÇÔöÇ @fontsource/manrope@5.3.0
+Ôö£ÔöÇÔöÇ @fontsource/poppins@5.3.0
+Ôö£ÔöÇÔöÇ @fontsource/space-grotesk@5.3.1
+Ôö£ÔöÇÔöÇ @fontsource/unbounded@5.3.0
+Ôö£ÔöÇÔöÇ @tailwindcss/vite@4.2.2
+Ôö£ÔöÇÔöÇ @types/react-dom@19.2.3
+Ôö£ÔöÇÔöÇ @types/react@19.2.14
+Ôö£ÔöÇÔöÇ @vitejs/plugin-react@4.7.0
+Ôö£ÔöÇÔöÇ eslint-plugin-react-hooks@5.2.0
+Ôö£ÔöÇÔöÇ eslint-plugin-react-refresh@0.4.26
+Ôö£ÔöÇÔöÇ eslint-plugin-react@7.37.5
+Ôö£ÔöÇÔöÇ eslint@9.39.4
+Ôö£ÔöÇÔöÇ globals@16.5.0
+Ôö£ÔöÇÔöÇ gsap@3.15.0
+Ôö£ÔöÇÔöÇ lucide-react@1.8.0
+Ôö£ÔöÇÔöÇ motion@14.7.1
+Ôö£ÔöÇÔöÇ react-dom@19.2.5
+Ôö£ÔöÇÔöÇ react-icons@5.7.0
+Ôö£ÔöÇÔöÇ react-router-dom@7.14.1
+Ôö£ÔöÇÔöÇ react@19.2.5
+Ôö£ÔöÇÔöÇ tailwindcss@4.2.2
+ÔööÔöÇÔöÇ vite@7.3.2
+
+
+=== IMPORTACOES ===
+import "./styles/globals.css";
+import "@fontsource/space-grotesk/600.css";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Menu, X } from "lucide-react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { createRoot } from "react-dom/client";
+import { FaLinkedinIn } from "react-icons/fa";
+import { FaRobot } from "react-icons/fa";
+import { FiGithub } from "react-icons/fi";
+import { LayoutGroup } from "framer-motion";
+import { motion, useMotionValueEvent, useScroll, useTransform } from "framer-motion";
+import { motion, useReducedMotion } from "motion/react";
+import { motion, useScroll, useReducedMotion } from "motion/react";
+import { motion, useTransform } from 'framer-motion'
+import { SiNodedotjs, SiFastify, SiPython, SiDjango, SiReact, SiNextdotjs, SiTypescript, SiJavascript, SiPostgresql, SiPrisma, SiDocker, SiGit, SiTailwindcss, SiGsap, SiFramer, SiExpress, SiNginx } from "react-icons/si";
+import { skills } from "../skills/skills";
+import { skills } from "./skills";
+import { StrictMode } from "react";
+import { TbFileDownload } from "react-icons/tb";
+import { terminalCommands } from "./terminalCommands";
+import { TfiEmail } from "react-icons/tfi";
+import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
+import { useRef, useEffect, useState } from "react";
+import { useState } from "react";
+import { useState } from 'react'
+import { useTerminal } from "./useTerminal";
+import AboutSection from "../../features/about/AboutSection";
+import App from "./app/App.jsx";
+import Contact from "./Contact";
+import contactLinks from "./contactLinks";
+import ContactSection from "../../features/contact/ContactSection";
+import Container from "../../components/layout/container/Container";
+import Container from "../container/Container";
+import experience from "../experience/experience";
+import experience from "./experience";
+import ExperienceItem from "./ExperienceItem";
+import ExperienceSection from "../../features/experience/ExperienceSection";
+import Footer from "../../components/layout/footer/Footer";
+import Header from "../../components/layout/header/Header";
+import HeroSection from "../../features/hero/HeroSection";
+import Home from "../pages/Home/Home";
+import LoadingLineReveal from "../../components/ui/LoadingLineReveal";
+import MainLayout from "../layouts/MainLayout/MainLayout";
+import ProjectCard from "./ProjectCard";
+import projects from "../projects/projects";
+import projects from "./projects";
+import ProjectsSection from "../../features/projects/ProjectsSection";
+import RoutesApp from "./routes";
+import SectionTitle from "../../components/ui/SectionTitle";
+import SkillsSection from "../../features/skills/SkillsSection";
